@@ -29,3 +29,62 @@ button {
 margin-top: 0.5rem;
 padding: 0.3rem 0.6rem;
 }
+
+/* Public Note Page Styles */
+.public-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 4rem;
+  padding: 1rem;
+}
+
+.public-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 2rem;
+  max-width: 500px;
+  width: 100%;
+  text-align: center;
+}
+
+.public-title {
+  margin-bottom: 0.5rem;
+  font-size: 1.8rem;
+  color: #333;
+}
+
+.public-content {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 1.5rem;
+}
+
+.public-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.public-btn {
+  padding: 0.5rem 1rem;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.public-btn:hover {
+  background-color: #45a049;
+}
+
+.loading {
+  text-align: center;
+  margin-top: 2rem;
+  font-weight: bold;
+  color: #666;
+}
